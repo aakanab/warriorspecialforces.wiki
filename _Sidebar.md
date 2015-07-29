@@ -1,0 +1,1 @@
+![Русь! Воин. Спецназ.](http://smages.com/?v=pupaoa.gif)
